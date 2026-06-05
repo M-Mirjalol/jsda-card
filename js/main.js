@@ -20,7 +20,7 @@ function addUser() {
                 <p class="text">${user.text}</p>
                 <p class="text__name">${user.narx}</p>
                 <h1 class="number">0</h1>
-                <div class="buttons">
+                <div class="buttons">card
                     <button class="ayir">-</button>
                     <button class="sub">RESET</button>
                     <button class="qowiw">+</button>
